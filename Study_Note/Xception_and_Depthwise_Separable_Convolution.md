@@ -88,3 +88,6 @@ Think of an **RGB image** (3 channels: **Red**, **Green**, **Blue**):
 ### The Key Rule
 * In **Depthwise Convolution**, channels **never talk to each other** (Red only looks at Red, Green only looks at Green, Blue only looks at Blue).
 * In **Depthwise Separable Convolution (DSC)**, channels stay separate during Step 1, and **finally talk to each other in Step 2** through the `1 × 1` filter.
+
+
+Link to study: https://www.youtube.com/watch?v=vVaRhZXovbw (really helpful)
