@@ -10,6 +10,8 @@
 * Channels inside the same group mix together, while channels in different groups stay separate.
 * Setting **groups = 1** gives a **standard convolution** (all channels connected).
 * Setting **groups = $C_{\text{in}}$** gives a **depthwise convolution** (one group per channel).
+* Standard 3x3 Convolution (`convolution-animation-3x3-kernel.gif`)
+* 2-Group Convolution (`convolution-animation-3x3-kernel-2-groups.gif`)
 
 ---
 
@@ -18,12 +20,15 @@
 * Instead of one 3D filter spanning all channels at once, each channel gets its own flat $K \times K$ spatial filter (e.g., Red only talks to Red, Green only talks to Green, Blue only talks to Blue).
 * Channels never mix with each other during this step, and the output channel count stays equal to the input channel count ($C_{\text{out}} = C_{\text{in}}$).
 
+* Depthwise Convolution (`depthwise-convolution-animation-3x3-kernel.gif`)
+
 ---
 
 ### 4. What Depthwise Separable Convolution Is
 **Depthwise separable convolution** splits one heavy convolution into two lighter steps—decoupling **spatial filtering** from **channel mixing**:
 1. **Depthwise convolution:** Filters each channel independently across height and width.
 2. **Pointwise (`1x1`) convolution:** Blends information across all channels at each pixel location to produce the final output channels.
+- Depthwise Separable Convolution (`depthwise-separable-convolution-animation-3x3-kernel.gif`)
 
 ---
 
@@ -89,5 +94,5 @@ Think of an **RGB image** (3 channels: **Red**, **Green**, **Blue**):
 * In **Depthwise Convolution**, channels **never talk to each other** (Red only looks at Red, Green only looks at Green, Blue only looks at Blue).
 * In **Depthwise Separable Convolution (DSC)**, channels stay separate during Step 1, and **finally talk to each other in Step 2** through the `1 × 1` filter.
 
-
+Animations from [Animated AI](https://animatedai.github.io/) ([GitHub Repo](https://github.com/animatedai/animatedai.github.io)):
 Link to study: https://www.youtube.com/watch?v=vVaRhZXovbw (really helpful)
