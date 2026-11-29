@@ -12,7 +12,7 @@
 * Setting **groups = $C_{\text{in}}$** gives a **depthwise convolution** (one group per channel).
 
   
-![Standard 3x3 Convolution]([https://raw.githubusercontent.com/animatedai/animatedai.github.io/main/assets/convolution-animation-3x3-kernel.gif](https://animatedai.github.io/media/convolution-animation-3x3-kernel.gif))
+![Standard 3x3 Convolution](https://animatedai.github.io/media/convolution-animation-3x3-kernel.gif)
 ![2-Group Convolution](https://raw.githubusercontent.com/animatedai/animatedai.github.io/main/assets/convolution-animation-3x3-kernel-2-groups.gif)
 
 ---
